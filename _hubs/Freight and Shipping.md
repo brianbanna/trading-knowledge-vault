@@ -26,6 +26,7 @@ Hub note. Links every note in the Freight and Shipping cluster so its title labe
 - [[Freight Seasonal Calendar]]
 - [[Laytime, Demurrage and Despatch]]
 - [[Market Hire]]
+- [[Notice of Readiness]]
 - [[Physical vs Paper Freight]]
 - [[Port Congestion and Waiting Time]]
 - [[Relet]]
@@ -38,3 +39,4 @@ Hub note. Links every note in the Freight and Shipping cluster so its title labe
 - [[Voyage Charter vs Time Charter]]
 - [[War Risk Premium]]
 - [[Wet Tanker Classes]]
+- [[Worldscale]]

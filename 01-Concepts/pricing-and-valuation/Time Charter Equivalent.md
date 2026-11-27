@@ -18,6 +18,8 @@ TCE is the single yardstick a freight desk uses to make the core employment deci
 
 Failure case: bunkers spike from 550 to 750 USD per tonne mid voyage planning and the discharge port hits congestion, adding 6 days of waiting. Voyage costs climb to about USD 1,450,000 and round trip days rise to 41. Now `TCE = (2,040,000 - 1,450,000) / 41 = 590,000 / 41 = about USD 14,400 per day`. The same freight rate now yields a TCE well below the 20,000 period alternative. The voyage that looked profitable collapses because fuel cost and time on the water both moved against it, which is exactly the [[Bunker Risk]] and [[Port Congestion and Waiting Time]] exposure embedded in any voyage TCE.
 
+Lesson check, 18 November 2026: freight 2,000,000 $, voyage costs 800,000 $, 40 days gives (2,000,000 − 800,000) / 40 = 30,000 $/day, then compared with the period rate on offer.
+
 **Simplified:** A voyage is quoted per tonne of cargo and a period charter per day, so you cannot tell which pays better just by looking. TCE rewrites the voyage as a per day number: take the freight you collect, subtract the cost of doing that trip (fuel, ports, canals, commissions), divide by how many days the trip takes. If that daily number beats the period rate on offer, run spot. If fuel jumps or the ship sits stuck at port, costs and days both grow and the per day number can fall below the alternative, turning a good looking voyage into a poor one.
 
 ## Key mechanics and formulas

@@ -17,6 +17,7 @@ Hub note. Links every note in the Physical Trading cluster so its title labels t
 - [[Counterparty Risk]]
 - [[Exchange for Physical]]
 - [[Force Majeure]]
+- [[Incoterms]]
 - [[Letter of Credit]]
 - [[Offtake Agreement]]
 - [[Operational Risk]]

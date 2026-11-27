@@ -1,5 +1,5 @@
 ---
-aliases: [delta, option delta, hedge ratio]
+aliases: [delta, option delta]
 tags:
   - "#quant"
   - "#fx"
