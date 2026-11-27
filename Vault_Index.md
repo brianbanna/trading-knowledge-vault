@@ -1,31 +1,31 @@
 # Vault Index
 
-Generated: 2026-11-27 from github.com/brianbanna/trading-knowledge-vault at d71078f
-Total notes: 387 (384 concept notes, 3 case cards), plus 13 index pages
+Generated: 2026-11-27 from github.com/brianbanna/trading-knowledge-vault at 8f14b36
+Total notes: 396 (392 concept notes, 4 case cards), plus 13 index pages
 Cargill notes: 0. The vault is public and holds generic concepts only.
 
 Counts by group:
-- Market structure: 77
-- Pricing and valuation: 65
+- Market structure: 80
+- Pricing and valuation: 66
 - Microstructure: 26
 - Risk: 24
 - Macro: 23
 - Quantitative: 28
-- Freight and shipping: 28
+- Freight and shipping: 32
 - Instruments: 41
 - Markets: 6
 - Strategies: 22
 - People and firms: 4
 - Data and indicators: 16
 - Infrastructure: 24
-- Cases: 3
+- Cases: 4
 
-Counts by hub (a note can sit in more than 1): Quant and Risk 94, Microstructure, Execution and Infrastructure 77, Energy 61, Macro, FX, Rates and Equities 56, Metals 40, Agriculture and Softs 26, Freight and Shipping 25, Physical Trading 5, no hub 3
-Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt Brothers Silver Corner 1980; Market and Desk Map; Probo Koala 2006; Sources of Trading House Edge; Three Transformations
+Counts by hub (a note can sit in more than 1): Quant and Risk 96, Microstructure, Execution and Infrastructure 77, Energy 61, Macro, FX, Rates and Equities 56, Metals 40, Freight and Shipping 28, Agriculture and Softs 26, Physical Trading 8, no hub 4
+Added since the 2026-11-27 index (9): 2020 Floating Storage; Average Price Settlement; Bill of Lading; FFA Settlement and Rolls; Hedge Ratio; Incoterms; Notice of Readiness; Squeeze and Corner; Worldscale
 
 ---
 
-## Market structure (77)
+## Market structure (80)
 
 - 0DTE — Options that expire the same trading day, now near 50% of SPX volume, where dealer gamma hedging drives intraday moves that leak into FX and commodities
 - Arbitrageur — Trader who buys the cheap leg and sells the dear leg of a mispricing, enforcing the law of one price across futures curves and FX cross rates
@@ -36,6 +36,7 @@ Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt 
 - Basis Point — 0.01%, the standard unit for quoting rate moves, swap spreads, and yield differentials; misreading it as a full percent is a 100x error
 - Bid — The lower side of a two way quote, the price you receive when selling immediately; bids vanish fast on bad news, worsening fills for sellers who wait
 - Big Figure — The round number handle of an FX rate that dealers omit when quoting, and a psychological level where option barriers and stop clusters concentrate
+- Bill of Lading — The bill of lading (B/L) is the document the ship issues when cargo is loaded
 - Cable — Desk slang for GBP/USD, named after the 1866 transatlantic telegraph cable, driven by Bank of England policy and UK political risk
 - Cancel — Withdrawing a resting order before it fills, where the round trip latency window leaves it exposed to being picked off on a stale quote
 - Cancelled Warrants — LME warrants flagged for withdrawal, a leading indicator of physical metal demand; a high cancellation ratio signals shrinking deliverable supply and squeeze risk
@@ -65,6 +66,7 @@ Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt 
 - G10 Currencies — The 10 most liquid developed market currencies forming 45 pairs and 80% of FX turnover; the default universe for systematic carry, momentum, and value strategies
 - Grains — CBOT agricultural futures in corn, wheat, soybeans, and rice; seasonal and WASDE driven, where weather shocks in key regions can trigger 30 to 50% rallies
 - Hard Commodities — Mined or extracted resources like energy and metals with long supply lead times and indefinite storage; delayed supply response drives multi year boom and bust cycles
+- Incoterms — Incoterms are the standard delivery terms of a sale contract, published by the International Chamber of Commerce
 - Internalization — Dealers crossing opposing client orders on their own book instead of hedging externally, capturing the full spread risk free; top FX banks internalize 60 to 80% of spot, shrinking public price discovery
 - IOC — Immediate or Cancel order that fills whatever liquidity is available now and discards the rest, never resting on the book; the default aggressor type for taking depth without revealing total size
 - Last Look — The dealer's right to reject a client trade within a 50 to 200 ms window after submission; a free option on client flow and one of the largest hidden costs in FX execution
@@ -94,6 +96,7 @@ Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt 
 - Sources of Trading House Edge — Competition squeezes each physical spread to the marginal house's cost; a house keeps its own cost advantage, which comes from assets, contracts, information and balance sheet, not from a better model
 - Speculator — Non commercial trader taking price risk for profit with no physical exposure; supplies the liquidity that lets hedgers offload risk
 - Spot Rate — Current price for immediate (T+2) currency exchange; the anchor from which forwards, swaps, and options are priced
+- Squeeze and Corner — A squeeze happens when shorts must deliver or buy back and the deliverable supply is too small, so the prompt price jumps above later months
 - Stop Loss — Order that converts to a market order at a set level to cap trade losses; gaps can breach the intended limit
 - Swap — OTC fixed for floating cash exchange over a commodity index; a strip of forwards and the primary custom hedging tool for producers
 - Tank Tops — Crude storage near full capacity forcing shut ins and deep discounts; the condition behind April 2020's negative WTI print
@@ -105,10 +108,11 @@ Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt 
 - Volume — Count of contracts traded in a session; a flow measure that confirms conviction behind a price move, unlike open interest which counts live positions
 - Warrant — LME document of title to a warehouse metal lot; cancellations signal physical buyers pulling metal and anchor futures prices to the physical market
 
-## Pricing and valuation (65)
+## Pricing and valuation (66)
 
 - API Gravity — Inverted density scale for crude where higher means lighter oil; drives refined product yield, refinery fit, and grade price differentials
 - ATM — Option strike set at the forward rate, carrying maximum time value and zero intrinsic; the headline vol that anchors the entire FX surface
+- Average Price Settlement — Physical cargoes are rarely priced at 1 fixed number
 - Backwardation — Downward sloping curve where deferred delivery trades below nearby, signaling tight near term supply and paying long positions positive roll yield
 - Backwardation Roll Gain — Profit from rolling a long future when the front sits above the deferred; a persistent commodity carry return that mirrors FX carry
 - Barrier Option — Exotic whose payoff switches on or off when spot touches a level (knock in or knock out); cheaper than a vanilla and the dominant FX exotic flow
@@ -286,7 +290,7 @@ Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt 
 - Z-Score — Number of standard deviations a reading sits from its mean; the primary mean reversion entry signal that normalizes spreads across units
 - Zomma — Cross greek dGamma/dVol; shifts gamma from ATM toward the wings as vol rises, compounding subsequent spot losses on short OTM positions
 
-## Freight and shipping (28)
+## Freight and shipping (32)
 
 - Ballast Leg Economics — Pricing the empty repositioning voyage into the freight quote so round trip TCE, not the laden rate, reflects true vessel earnings; often halves the daily figure
 - Baltic Exchange and the Dry Indices — London panel assessed dry bulk freight benchmarks whose BDI blends Capesize, Panamax, and Supramax sub indices and sets the settlement reference for Forward Freight Agreements
@@ -296,13 +300,16 @@ Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt 
 - Charter Party — The written contract that hires a ship, where clause wording on laytime, demurrage, and off hire can move more money than the headline freight rate
 - Dry Bulk versus Wet Bulk — Splits freight into solid cargo on bulk carriers versus liquid cargo on tankers; mechanically separate fleets with their own indices, demand drivers, and no cross hedging
 - EEXI and CII Regulations — IMO carbon rules forcing slow steaming: EEXI caps engine power once, CII grades annual efficiency; both remove effective tonnage and tighten freight supply
+- FFA Settlement and Rolls — A standard dry bulk FFA month settles against the average of every published Baltic index day in that month; a quarter averages its 3 months and a calendar year its 12
 - Forward Freight Agreement — Cash settled swap on a Baltic freight route, letting a trader fix a shipping rate on paper months ahead with no vessel involved
 - Freight — Seaborne shipping cost quoted in Worldscale; the gating variable deciding whether cross basin crude arbitrage is economic, and one of the most volatile inputs in commodities
 - Freight Basis Risk — Residual gap left after hedging a physical lane with an index FFA; the wedge between your route and the Baltic basket where hedged freight PnL lands
 - Freight Options — Asian style options on FFA routes settling against the average Baltic assessment; pay a premium to cap or floor freight cost while keeping favourable moves
 - Freight Rate Risk — Exposure of PnL to changes in the cost of moving cargo by sea; the gating variable that decides whether a location arbitrage clears
+- Hedge Ratio — The hedge ratio is the quantity of hedge instrument held per unit of physical exposure
 - Laytime, Demurrage and Despatch — The voyage charter time framework where exceeding the loading and discharge allowance triggers daily demurrage penalties while beating it earns half rate despatch; the largest source of cash leakage on a fixture
 - Market Hire — Prevailing daily time charter rate you mark open period freight positions against; the freight forward curve compressed into one number
+- Notice of Readiness — The notice of readiness (NOR) is the master's formal message that the ship has arrived and is ready to load or discharge
 - Physical vs Paper Freight — The two ways to take a freight view: chartering real steel with operational alpha and capital tied up, versus cash settled FFAs on a Baltic index; the core desk capital allocation question, with basis as residual
 - Port Congestion and Waiting Time — Vessels queuing at anchor shrink effective fleet supply without changing fleet size; anchorage counts lead the Baltic dry indices
 - Relet — Charter a ship in at fixed hire, employ it out on voyages, and pocket the TCE minus hire margin; structurally long freight
@@ -316,6 +323,7 @@ Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt 
 - Voyage Charter vs Time Charter — The 2 ways to hire a ship, splitting who pays bunkers and bears freight risk; the first risk decision that tells a freight trader what to hedge
 - War Risk Premium — The per voyage marine insurance charge for transiting a contested chokepoint that becomes a hard per barrel toll, keeping the Brent curve bid even as flat price fades
 - Wet Tanker Classes — The tanker size ladder from MR to VLCC crossed with the dirty versus clean split, fixing which cargoes a ship lifts and which freight market prices it
+- Worldscale — Worldscale is the unit tanker freight is quoted in
 
 ## Instruments (41)
 
@@ -448,8 +456,9 @@ Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt 
 - TWAP — Execution algorithm that slices an order into equal pieces at fixed time intervals ignoring volume; preferred for lumpy commodity liquidity and 24 hour FX where it resists gaming
 - VWAP — Volume weighted average price serving as both the standard institutional execution benchmark and an algorithm that paces child orders proportional to expected volume per bucket
 
-## Cases (3)
+## Cases (4)
 
+- 2020 Floating Storage — In March and April 2020 demand collapsed and supply jumped, the oil curve went into steep contango, and houses bought cheap prompt crude, stored it on tankers and sold it forward
 - 2022 European Gas Crisis and US LNG — Russian pipeline cuts left LNG as the only fast supply, so flexible US offtake holders captured the TTF to Henry Hub gap while plants earned only fees
 - Hunt Brothers Silver Corner 1980 — The Hunts took delivery until shorts could not find silver, until rule changes, scrap supply and margin calls broke the corner on Silver Thursday
 - Probo Koala 2006 — Trafigura's gasoline blending margin on cheap coker naphtha rested on unpriced waste disposal, ending in the Abidjan dumping and settlements
@@ -484,7 +493,7 @@ The 30 longest notes by word count, with their path. Load these in full when a q
 6. Bunkers, IFO versus MGO, and the Bunker Hedge (1687 words) `01-Concepts/pricing-and-valuation/Bunkers, IFO versus MGO, and the Bunker Hedge.md`
 7. Time Charter (1647 words) `01-Concepts/market-structure/Time Charter.md`
 8. Harvest Pressure (1631 words) `01-Concepts/pricing-and-valuation/Harvest Pressure.md`
-9. Time Charter Equivalent (1487 words) `01-Concepts/pricing-and-valuation/Time Charter Equivalent.md`
+9. Time Charter Equivalent (1518 words) `01-Concepts/pricing-and-valuation/Time Charter Equivalent.md`
 10. EEXI and CII Regulations (1480 words) `03-Markets/EEXI and CII Regulations.md`
 11. Voyage Charter (1476 words) `01-Concepts/market-structure/Voyage Charter.md`
 12. Physical vs Paper Freight (1475 words) `01-Concepts/market-structure/Physical vs Paper Freight.md`
