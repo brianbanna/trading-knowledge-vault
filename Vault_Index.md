@@ -1,27 +1,31 @@
 # Vault Index
 
-Generated: 2026-10-07
-Total notes: 394
+Generated: 2026-11-27 from github.com/brianbanna/trading-knowledge-vault at d71078f
+Total notes: 387 (384 concept notes, 3 case cards), plus 13 index pages
+Cargill notes: 0. The vault is public and holds generic concepts only.
 
-Counts by subdomain:
-- Market structure: 89
-- Pricing and valuation: 71
+Counts by group:
+- Market structure: 77
+- Pricing and valuation: 65
 - Microstructure: 26
-- Risk: 27
+- Risk: 24
 - Macro: 23
 - Quantitative: 28
+- Freight and shipping: 28
 - Instruments: 41
-- Markets: 7
-- Strategies: 25
+- Markets: 6
+- Strategies: 22
 - People and firms: 4
-- Data and indicators: 18
+- Data and indicators: 16
 - Infrastructure: 24
-- Cases: 1
-- Physical commodities: 10
+- Cases: 3
+
+Counts by hub (a note can sit in more than 1): Quant and Risk 94, Microstructure, Execution and Infrastructure 77, Energy 61, Macro, FX, Rates and Equities 56, Metals 40, Agriculture and Softs 26, Freight and Shipping 25, Physical Trading 5, no hub 3
+Added since the 2026-10-07 index (6): 2022 European Gas Crisis and US LNG; Hunt Brothers Silver Corner 1980; Market and Desk Map; Probo Koala 2006; Sources of Trading House Edge; Three Transformations
 
 ---
 
-## Market structure (89)
+## Market structure (77)
 
 - 0DTE — Options that expire the same trading day, now near 50% of SPX volume, where dealer gamma hedging drives intraday moves that leak into FX and commodities
 - Arbitrageur — Trader who buys the cheap leg and sells the dear leg of a mispricing, enforcing the law of one price across futures curves and FX cross rates
@@ -38,13 +42,11 @@ Counts by subdomain:
 - Cash Settlement — Settling a derivatives position by exchanging the cash difference against a reference index instead of physical delivery, which opens markets to financial traders but adds basis risk
 - Cathode — The 99.99% pure refined copper deliverable on the LME, where regional premiums above the benchmark reveal where metal is tight and arb flows redirect supply
 - Central Limit Order Book — The centralized book matching all buy and sell orders by price time priority, the foundation of exchange price discovery; FX has no consolidated equivalent
-- Charter Party — The written contract that hires a ship, where clause wording on laytime, demurrage, and off hire can move more money than the headline freight rate
 - Concentrate — The intermediate ore product that must be smelted into refined metal, whose tightness leads refined copper prices by 3 to 6 months through TC/RC signals
 - Cross Pairs — Currency pairs with no USD leg, isolating the bilateral relationship between two economies; useful for relative exporter views like AUD/CAD or NOK/SEK
 - Currency Pair — The fundamental FX unit quoting a base currency in units of a quote currency; every trade simultaneously buys the base and sells the quote
 - Dark Pool — A private venue where orders stay hidden until they match, cutting market impact and front running on large flows at the cost of uncertain, often partial fills
 - Delivery — The physical settlement of expiring futures that forces convergence to spot via arbitrage; the April 2020 negative WTI print came from delivery gridlock at Cushing
-- Dry Bulk versus Wet Bulk — Splits freight into solid cargo on bulk carriers versus liquid cargo on tankers; mechanically separate fleets with their own indices, demand drivers, and no cross hedging
 - ECN — Anonymous central limit order book matching interbank FX without a dealer; EBS and Reuters Matching set the benchmark spot price feeding every other venue
 - EM Currencies — Developing economy currencies paying 5 to 15 points of carry above USD to compensate for devaluation, intervention, and capital control risk; often traded via NDFs
 - Exercise — The buyer's act of invoking an option to transact at the strike; American versus European style sets when, and residual time value governs whether to exercise early or sell
@@ -56,8 +58,6 @@ Counts by subdomain:
 - FOK — Fill or Kill order demanding the full size execute at once or cancel entirely; used for spread legs and hedges where a partial fill creates naked risk
 - Force Majeure — Contract clause voiding a delivery obligation when extraordinary events make performance impossible; it removes contracted supply instantly, tightening prompt spreads while the flat price barely moves
 - Forward Contract — Private OTC agreement to trade an asset at a set price on a future date, fully customizable but carrying bilateral credit risk and settling at maturity
-- Forward Freight Agreement — Cash settled swap on a Baltic freight route, letting a trader fix a shipping rate on paper months ahead with no vessel involved
-- Freight Options — Asian style options on FFA routes settling against the average Baltic assessment; pay a premium to cap or floor freight cost while keeping favourable moves
 - Front Month — The nearest expiring active futures contract, most liquid and tightest, where physical tightness shows first; the M1 minus M2 spread reads near term supply and demand
 - Futures Contract — Standardized exchange traded agreement cleared through a clearinghouse with daily mark to market and posted margin; the backbone of commodity price discovery and hedging
 - FX Market Hours — The 24/5 rotation through Sydney, Tokyo, London, and New York sessions; liquidity peaks in the London New York overlap, driving spreads and slippage by hour
@@ -68,7 +68,6 @@ Counts by subdomain:
 - Internalization — Dealers crossing opposing client orders on their own book instead of hedging externally, capturing the full spread risk free; top FX banks internalize 60 to 80% of spot, shrinking public price discovery
 - IOC — Immediate or Cancel order that fills whatever liquidity is available now and discards the rest, never resting on the book; the default aggressor type for taking depth without revealing total size
 - Last Look — The dealer's right to reject a client trade within a 50 to 200 ms window after submission; a free option on client flow and one of the largest hidden costs in FX execution
-- Laytime, Demurrage and Despatch — The voyage charter time framework where exceeding the loading and discharge allowance triggers daily demurrage penalties while beating it earns half rate despatch; the largest source of cash leakage on a fixture
 - Limit Order — An order setting the worst acceptable price that guarantees price but not fill, resting in the book until executed; trades slippage for opportunity cost and provides the liquidity market makers earn spread on
 - Lit Venue — A trading venue where all resting orders are publicly visible in the order book, giving full price transparency but leaking intent on large orders; CME, ICE, LME, and FX ECNs are lit
 - LME Prompt Date — The LME structure where every business day out to 3 months is a separate tradeable date rather than a monthly expiry, enabling granular Cash to 3M and Tom/Next spread trades on physical tightness
@@ -83,46 +82,37 @@ Counts by subdomain:
 - Open Interest — The stock of futures or option contracts still open, distinct from volume; read with price direction it reveals whether a move carries new conviction or is just short covering and position unwinding
 - Option — A contract granting the right but not obligation to buy (call) or sell (put) at a strike, with capped premium loss and asymmetric payoff; the instrument for hedging one direction and trading volatility
 - Partial Fill — When only part of an order executes and the remainder works on, leaving a half hedge plus a chase, wait, or cancel decision; routine even in EUR/USD and the norm in thin far dated contracts
-- Physical vs Paper Freight — The two ways to take a freight view: chartering real steel with operational alpha and capital tied up, versus cash settled FFAs on a Baltic index; the core desk capital allocation question, with basis as residual
 - Pip — The smallest standard FX price increment, 0.0001 for most pairs and 0.01 for JPY, the universal unit for spreads, stops, and PnL whose dollar value varies by pair and position size
 - Platts Window — The 30 minute daily Market on Close where physical houses submit public bids and offers that set Dated Brent and other benchmarks underpinning trillions in contracts; a real time read on physical tightness
-- PnL — Profit and loss, realized plus unrealized; the daily scorecard driving risk limits, capital allocation, and trader compensation.
-- Port Congestion and Waiting Time — Vessels queuing at anchor shrink effective fleet supply without changing fleet size; anchorage counts lead the Baltic dry indices.
-- Position — Your current holding by instrument, direction, and size; the state that generates PnL as prices move.
-- Realized PnL — Locked in profit or loss from closed trades; the permanent, bonus and tax relevant measure of performance.
-- Refinery Utilization — Throughput as a percent of operable capacity; links crude demand to product supply and drives crack and calendar spread moves.
-- Shadow Fleet — Aging, opaque, uninsured tankers moving sanctioned oil; enforcement intensity sets the discount on capped grades and mainstream freight demand.
-- Short — Owing an asset to profit from a price fall; unlimited downside makes shorts more prone to blowups than longs.
-- Single Dealer Platform — A bank's proprietary FX venue streaming tailored prices with last look; handles 60 to 70 percent of spot volume with hidden execution costs.
-- Soft Commodities — Grown tropical crops with biological supply lag; weather and disease shocks trend for years and resist mean reversion.
-- Speculator — Non commercial trader taking price risk for profit with no physical exposure; supplies the liquidity that lets hedgers offload risk.
-- Spot Rate — Current price for immediate (T+2) currency exchange; the anchor from which forwards, swaps, and options are priced.
-- Stop Loss — Order that converts to a market order at a set level to cap trade losses; gaps can breach the intended limit.
-- Swap — OTC fixed for floating cash exchange over a commodity index; a strip of forwards and the primary custom hedging tool for producers.
-- Tank Tops — Crude storage near full capacity forcing shut ins and deep discounts; the condition behind April 2020's negative WTI print.
-- TC In and TC Out — Operator rents a ship in at fixed cost then relets or trades it out; the sublet spread is a directional freight position.
-- Tick — Smallest price increment an instrument can move; sets the minimum spread and, times contract size, the dollar PnL per tick.
-- Time Charter — Hiring a whole ship at a fixed daily rate while paying voyage costs; the period rate embeds the freight forward curve.
-- Trading Taxonomy — A trading seat is a point on 8 orthogonal axes such as capital, decision, and liquidity, not a single label like prop versus discretionary.
-- Turnaround Season — Scheduled spring and fall refinery maintenance that cuts crude runs; predictable in timing, variable in magnitude, traded via calendar spreads.
-- Unrealized PnL — Mark to market profit on open positions; changes every tick, consumes margin, and triggers calls when a position goes offside.
-- Vessel Classes and Deadweight Tonnage — Standard dry bulk size bands from Handysize to VLOC plus payload capacity; matching hull to route and berth decides voyage economics.
+- PnL — Profit and loss, realized plus unrealized; the daily scorecard driving risk limits, capital allocation, and trader compensation
+- Position — Your current holding by instrument, direction, and size; the state that generates PnL as prices move
+- Realized PnL — Locked in profit or loss from closed trades; the permanent, bonus and tax relevant measure of performance
+- Refinery Utilization — Throughput as a percent of operable capacity; links crude demand to product supply and drives crack and calendar spread moves
+- Short — Owing an asset to profit from a price fall; unlimited downside makes shorts more prone to blowups than longs
+- Single Dealer Platform — A bank's proprietary FX venue streaming tailored prices with last look; handles 60 to 70 percent of spot volume with hidden execution costs
+- Soft Commodities — Grown tropical crops with biological supply lag; weather and disease shocks trend for years and resist mean reversion
+- Sources of Trading House Edge — Competition squeezes each physical spread to the marginal house's cost; a house keeps its own cost advantage, which comes from assets, contracts, information and balance sheet, not from a better model
+- Speculator — Non commercial trader taking price risk for profit with no physical exposure; supplies the liquidity that lets hedgers offload risk
+- Spot Rate — Current price for immediate (T+2) currency exchange; the anchor from which forwards, swaps, and options are priced
+- Stop Loss — Order that converts to a market order at a set level to cap trade losses; gaps can breach the intended limit
+- Swap — OTC fixed for floating cash exchange over a commodity index; a strip of forwards and the primary custom hedging tool for producers
+- Tank Tops — Crude storage near full capacity forcing shut ins and deep discounts; the condition behind April 2020's negative WTI print
+- Three Transformations — A physical trader changes a commodity in space, time or quality and is paid by the location, calendar or quality spread, each capped by the cost of the transformation
+- Tick — Smallest price increment an instrument can move; sets the minimum spread and, times contract size, the dollar PnL per tick
+- Trading Taxonomy — A trading seat is a point on 8 orthogonal axes such as capital, decision, and liquidity, not a single label like prop versus discretionary
+- Turnaround Season — Scheduled spring and fall refinery maintenance that cuts crude runs; predictable in timing, variable in magnitude, traded via calendar spreads
+- Unrealized PnL — Mark to market profit on open positions; changes every tick, consumes margin, and triggers calls when a position goes offside
 - Volume — Count of contracts traded in a session; a flow measure that confirms conviction behind a price move, unlike open interest which counts live positions
-- Voyage Charter — The spot freight contract paying an owner a fixed rate per tonne while the owner burns bunkers and absorbs delay, locking the trader's transport cost
-- Voyage Charter vs Time Charter — The 2 ways to hire a ship, splitting who pays bunkers and bears freight risk; the first risk decision that tells a freight trader what to hedge
 - Warrant — LME document of title to a warehouse metal lot; cancellations signal physical buyers pulling metal and anchor futures prices to the physical market
-- Wet Tanker Classes — The tanker size ladder from MR to VLCC crossed with the dirty versus clean split, fixing which cargoes a ship lifts and which freight market prices it
 
-## Pricing and valuation (71)
+## Pricing and valuation (65)
 
 - API Gravity — Inverted density scale for crude where higher means lighter oil; drives refined product yield, refinery fit, and grade price differentials
 - ATM — Option strike set at the forward rate, carrying maximum time value and zero intrinsic; the headline vol that anchors the entire FX surface
 - Backwardation — Downward sloping curve where deferred delivery trades below nearby, signaling tight near term supply and paying long positions positive roll yield
 - Backwardation Roll Gain — Profit from rolling a long future when the front sits above the deferred; a persistent commodity carry return that mirrors FX carry
-- Ballast Leg Economics — Pricing the empty repositioning voyage into the freight quote so round trip TCE, not the laden rate, reflects true vessel earnings; often halves the daily figure
 - Barrier Option — Exotic whose payoff switches on or off when spot touches a level (knock in or knock out); cheaper than a vanilla and the dominant FX exotic flow
 - Basis — Difference between 2 reference prices, usually spot minus futures or across locations and grades; the raw material of every relative value trade
-- Bunkers, IFO versus MGO, and the Bunker Hedge — Marine fuel grades split by sulphur and refining, 40 to 60 percent of voyage cash cost; hedged with gasoil futures or port index swaps that carry basis risk
 - Butterfly — Average 25 delta wing vol minus ATM vol, measuring smile curvature; a volga trade that prices tail risk and widens ahead of binary events
 - Call Option — Right to buy at a fixed strike for a premium; the buyer risks only the premium for convex upside while a naked writer faces unbounded loss
 - Carry Cross Asset — Systematic factor harvesting the yield of high over low assets across FX, rates, commodities, and equities; positive on average but exposed to correlated crash unwinds
@@ -145,18 +135,16 @@ Counts by subdomain:
 - Floating Storage — Storing crude on tankers when contango exceeds charter plus financing; both a contango profit strategy and an AIS trackable leading indicator of oversupply
 - Forward Curve — The strip of futures prices across all delivery dates; the market's pricing of time and the substrate for every commodity relative value trade
 - Forward Points — Pips added to spot to build the FX forward rate from the interest rate differential; they are the carry a hedger or carry trader pays or receives
-- Freight — Seaborne shipping cost quoted in Worldscale; the gating variable deciding whether cross basin crude arbitrage is economic, and one of the most volatile inputs in commodities
-- Full Carry — Full carry is the maximum contango a forward curve can sustain before it becomes profitable to arbitrage away: futures price = spot + storage cost + insurance + financing, with 0 Convenience Yield.
+- Full Carry — The widest contango a curve can hold before cash and carry arbitrage closes it: spot plus storage, insurance and financing, with 0 convenience yield
 - Geopolitical Repricing Sequence — Oil shocks reprice in a fixed order of vol, skew, flat price, then curve; reading the sequence separates real disruption from headline noise and times the trade
 - GOFO — Gold dollar swap rate equal to the dollar rate minus the gold lease rate; rare negative readings signal extreme physical gold scarcity and mark turning points
 - Gold Silver Ratio — Gold price divided by silver, the classic precious metals relative value metric; readings above 80 favor a long silver short gold reversion over 6 to 18 months
-- Harvest Pressure — Harvest pressure is concentrated forced selling that hits a grain market during the annual harvest window: farmers with more grain than bin space truck it straight to the elevator and sell because they have nowhere else to put it, and elevators, now long a wall of physical grain, hedge that inventory by shorting futures.
+- Harvest Pressure — Forced selling in the harvest window as farmers short of bin space sell to elevators, which hedge the grain by shorting futures; it widens basis and depresses the nearby contract
 - Interest Rate Differential — The gap between two countries' benchmark rates, the main driver of FX forward pricing and carry; its expected direction moves spot more than its level
 - Intrinsic Value — The cash immediate exercise would yield, max(S minus K, 0) for a call; the premium's hard floor that survives to expiry, with the remainder being time value
 - ITM — An option whose immediate exercise pays, carrying intrinsic value; deep ITM tracks the underlying near delta 100 and decays slowly, a financed substitute for owning it
 - Lease Rate — Interest rate for borrowing physical gold, computed as dollar rate minus GOFO; spikes flag physical scarcity and looming short squeezes
 - London Fix — Twice daily LBMA electronic auction setting the benchmark gold price that settles ETFs, derivatives, and reserves; concentrated flow creates tradeable patterns
-- Market Hire — Prevailing daily time charter rate you mark open period freight positions against; the freight forward curve compressed into one number
 - Moneyness — Relationship between an option's strike and spot spanning ITM, ATM, OTM; sets the intrinsic versus time value split and approximates delta
 - Old Crop New Crop — Price spread between current harvest and next harvest futures; a direct read on present tightness versus expected future balance sheets
 - OTM — Options with zero intrinsic value and pure time value; cheap convex tail hedges and premium harvesting fodder driven entirely by implied vol
@@ -178,13 +166,11 @@ Counts by subdomain:
 - Strike Price — The fixed transaction price locked at contract creation that anchors an option on the moneyness scale and sets the threshold for exercise, breakeven, and premium outlay
 - Sweet vs Sour — Crude classification by sulfur content where the sweet premium over sour is an actively traded quality spread driven by refinery desulfurization capacity and environmental rules like IMO 2020
 - TC RC — Smelter treatment and refining charges that signal concentrate versus smelting capacity balance; collapsing TC/RCs forecast refined copper tightening 3 to 6 months ahead
-- Time Charter Equivalent — Converts a per tonne voyage into USD per day earnings gross of OPEX so a freight desk can rank a spot voyage against period time charter hire
 - Time Spread — Near minus deferred futures price difference that isolates curve shape from flat price; the most liquid oil spread, positive signals backwardation and near term tightness
 - Time Value — The premium above intrinsic value that prices the chance of further favorable movement; largest at the money, driven by implied volatility, and decayed to zero at expiry by theta
 - Troy Ounce — The 31.1035 gram precious metals unit, 9.7% heavier than the avoirdupois ounce; confusing the two misprices cross exchange gold and silver quotes by nearly 10%
 - Uncovered Interest Parity — The theory that spot moves offset interest differentials, empirically rejected via the forward premium puzzle; its persistent failure is why carry trades earn 4 to 6% annually
 - Vanilla Option — The simplest single strike single expiry call or put; FX quotes it by delta and tenor, and its implied vol defines the surface pricing every exotic
-- War Risk Premium — The per voyage marine insurance charge for transiting a contested chokepoint that becomes a hard per barrel toll, keeping the Brent curve bid even as flat price fades
 - Weather Premium — The risk buffer built into grain futures during planting and pollination that unwinds 10 to 20% when weather turns favorable; sized inversely to stocks to use
 
 ## Microstructure (26)
@@ -216,17 +202,14 @@ Counts by subdomain:
 - Turnover — How frequently positions are flattened and reestablished; it multiplies round trip cost and sets the per trade alpha hurdle a strategy must clear
 - Two Way Price — A simultaneous bid and ask shown together, forcing the counterparty to declare direction; the standard convention of market making
 
-## Risk (27)
+## Risk (24)
 
 - Basis Risk — Residual risk left when a hedge instrument differs from the exposure by location, grade, or timing; it converts flat price risk into spread risk
-- Bunker Risk — Marine fuel price moving against you between fixing a voyage and bunkering; at 40 to 60 percent of voyage cost, it dominates P&L
 - Carry Unwind — Rapid simultaneous reversal of carry trades on a volatility spike; funding currencies like JPY surge, correlations converge, and months of income vanish in days
 - Convexity — A nonlinear payoff that gains disproportionately from large moves while losing little on small ones; the shape of risk that decides tail survival
 - Correlation Breakdown — Sudden shift in cross asset correlations during stress that pushes diversified positions to lose together; the tail risk that undermines risk parity
 - Daily Loss Limit — Caps how much a desk can lose in one session before trading stops; typically sized at 3 to 5 times daily PnL volatility
 - Expected Shortfall — Average loss on the days worse than VaR; captures the tail depth VaR ignores and runs 2 to 3 times VaR for fat tailed commodities
-- Freight Basis Risk — Residual gap left after hedging a physical lane with an index FFA; the wedge between your route and the Baltic basket where hedged freight PnL lands
-- Freight Rate Risk — Exposure of PnL to changes in the cost of moving cargo by sea; the gating variable that decides whether a location arbitrage clears
 - Gap Risk — Price jumps discontinuously past where a stop would fill, so realized loss is a multiple of intended risk; only options or being flat protect
 - Hard Limit — Absolute system enforced threshold that fires the kill switch and may auto flatten on breach; the last line before a firm ending loss
 - Hedging — Offsetting position that trades large price risk for smaller basis risk plus cost; distinct from relative value by intent, not instrument
@@ -303,6 +286,37 @@ Counts by subdomain:
 - Z-Score — Number of standard deviations a reading sits from its mean; the primary mean reversion entry signal that normalizes spreads across units
 - Zomma — Cross greek dGamma/dVol; shifts gamma from ATM toward the wings as vol rises, compounding subsequent spot losses on short OTM positions
 
+## Freight and shipping (28)
+
+- Ballast Leg Economics — Pricing the empty repositioning voyage into the freight quote so round trip TCE, not the laden rate, reflects true vessel earnings; often halves the daily figure
+- Baltic Exchange and the Dry Indices — London panel assessed dry bulk freight benchmarks whose BDI blends Capesize, Panamax, and Supramax sub indices and sets the settlement reference for Forward Freight Agreements
+- Baltic Route Codes — Standardised labels like C3 and P2A that fix cargo, vessel size, and port pair for one voyage, defining exactly what an FFA settles against and where basis risk hides
+- Bunker Risk — Marine fuel price moving against you between fixing a voyage and bunkering; at 40 to 60 percent of voyage cost, it dominates P&L
+- Bunkers, IFO versus MGO, and the Bunker Hedge — Marine fuel grades split by sulphur and refining, 40 to 60 percent of voyage cash cost; hedged with gasoil futures or port index swaps that carry basis risk
+- Charter Party — The written contract that hires a ship, where clause wording on laytime, demurrage, and off hire can move more money than the headline freight rate
+- Dry Bulk versus Wet Bulk — Splits freight into solid cargo on bulk carriers versus liquid cargo on tankers; mechanically separate fleets with their own indices, demand drivers, and no cross hedging
+- EEXI and CII Regulations — IMO carbon rules forcing slow steaming: EEXI caps engine power once, CII grades annual efficiency; both remove effective tonnage and tighten freight supply
+- Forward Freight Agreement — Cash settled swap on a Baltic freight route, letting a trader fix a shipping rate on paper months ahead with no vessel involved
+- Freight — Seaborne shipping cost quoted in Worldscale; the gating variable deciding whether cross basin crude arbitrage is economic, and one of the most volatile inputs in commodities
+- Freight Basis Risk — Residual gap left after hedging a physical lane with an index FFA; the wedge between your route and the Baltic basket where hedged freight PnL lands
+- Freight Options — Asian style options on FFA routes settling against the average Baltic assessment; pay a premium to cap or floor freight cost while keeping favourable moves
+- Freight Rate Risk — Exposure of PnL to changes in the cost of moving cargo by sea; the gating variable that decides whether a location arbitrage clears
+- Laytime, Demurrage and Despatch — The voyage charter time framework where exceeding the loading and discharge allowance triggers daily demurrage penalties while beating it earns half rate despatch; the largest source of cash leakage on a fixture
+- Market Hire — Prevailing daily time charter rate you mark open period freight positions against; the freight forward curve compressed into one number
+- Physical vs Paper Freight — The two ways to take a freight view: chartering real steel with operational alpha and capital tied up, versus cash settled FFAs on a Baltic index; the core desk capital allocation question, with basis as residual
+- Port Congestion and Waiting Time — Vessels queuing at anchor shrink effective fleet supply without changing fleet size; anchorage counts lead the Baltic dry indices
+- Relet — Charter a ship in at fixed hire, employ it out on voyages, and pocket the TCE minus hire margin; structurally long freight
+- Scrubber Spread — VLSFO minus HSFO marine fuel spread (Hi5), the per tonne saving that decides whether a scrubber retrofit pays or strands capex
+- Shadow Fleet — Aging, opaque, uninsured tankers moving sanctioned oil; enforcement intensity sets the discount on capped grades and mainstream freight demand
+- TC In and TC Out — Operator rents a ship in at fixed cost then relets or trades it out; the sublet spread is a directional freight position
+- Time Charter — Hiring a whole ship at a fixed daily rate while paying voyage costs; the period rate embeds the freight forward curve
+- Time Charter Equivalent — Converts a per tonne voyage into USD per day earnings gross of OPEX so a freight desk can rank a spot voyage against period time charter hire
+- Vessel Classes and Deadweight Tonnage — Standard dry bulk size bands from Handysize to VLOC plus payload capacity; matching hull to route and berth decides voyage economics
+- Voyage Charter — The spot freight contract paying an owner a fixed rate per tonne while the owner burns bunkers and absorbs delay, locking the trader's transport cost
+- Voyage Charter vs Time Charter — The 2 ways to hire a ship, splitting who pays bunkers and bears freight risk; the first risk decision that tells a freight trader what to hedge
+- War Risk Premium — The per voyage marine insurance charge for transiting a contested chokepoint that becomes a hard per barrel toll, keeping the Brent curve bid even as flat price fades
+- Wet Tanker Classes — The tanker size ladder from MR to VLCC crossed with the dirty versus clean split, fixing which cargoes a ship lifts and which freight market prices it
+
 ## Instruments (41)
 
 - Aluminum Futures — Most traded LME base metal (AH), a proxy for energy and industrial policy since electricity is 30 to 40% of smelting cost and China makes 60% of supply
@@ -316,22 +330,22 @@ Counts by subdomain:
 - Dubai Crude — Medium sour Middle East to Asia benchmark priced through Platts swaps; the reference for Aramco Asian selling prices, traded against Brent via the EFS spread
 - DXY — Geometric weighted USD index against 6 majors, 57.6% euro; the shorthand for broad dollar strength that pressures every USD priced commodity
 - EUR/USD — The most traded pair, near 23% of FX turnover; primary expression of Fed versus ECB divergence and the anchor for the USD complex
-- Gold Futures — The only major commodity trading as a monetary asset, pricing real interest rates, USD strength, and safe haven demand simultaneously.
+- Gold Futures — The only major commodity trading as a monetary asset, pricing real interest rates, USD strength, and safe haven demand simultaneously
 - Henry Hub Natural Gas — US natural gas benchmark (NG) at the Louisiana pipeline hub; the world's cheapest major gas, whose spread to TTF and JKM sets global LNG export flows
 - KC Wheat Futures — High protein hard red winter bread wheat (KE); the clean Southern Plains drought and protein scarcity trade, best expressed as the spread over Chicago
-- Lead Futures — The least volatile base metal, 85% consumed by lead acid batteries; a 95% recycling rate makes secondary supply dominant and caps upside.
-- Nickel Futures — Volatile metal split between Class 1 battery grade (LME deliverable) and Class 2 stainless steel feed; the 2022 LME squeeze spiked it to $100,000/tonne.
+- Lead Futures — The least volatile base metal, 85% consumed by lead acid batteries; a 95% recycling rate makes secondary supply dominant and caps upside
+- Nickel Futures — Volatile metal split between Class 1 battery grade (LME deliverable) and Class 2 stainless steel feed; the 2022 LME squeeze spiked it to $100,000/tonne
 - NZD/USD — The kiwi, cleanest FX proxy for dairy terms of trade through GlobalDairyTrade auctions; a high beta carry currency that shadows AUD/USD
-- Palladium Futures — Catalytic converter metal for gasoline vehicles (85% of demand), Russia and South Africa dominated; EV adoption is flipping it from deficit to surplus.
-- Platinum Futures — Precious metal for diesel catalysts, jewelry, and hydrogen fuel cells; South Africa supplies 70%, and it trades at an anomalous discount to gold since 2015.
+- Palladium Futures — Catalytic converter metal for gasoline vehicles (85% of demand), Russia and South Africa dominated; EV adoption is flipping it from deficit to surplus
+- Platinum Futures — Precious metal for diesel catalysts, jewelry, and hydrogen fuel cells; South Africa supplies 70%, and it trades at an anomalous discount to gold since 2015
 - RBOB Gasoline Futures — Unfinished gasoline blendstock (RB) delivered in New York Harbor; the light end of the barrel and most seasonal refined product, driven by summer driving demand and the gasoline crack
 - S&P 500 — Float weighted index of 500 large US firms; the cleanest real time read on global risk appetite, inverse to the VIX, driving commodity and FX correlations
-- Silver Futures — Dual investment and industrial metal, 50% industrial demand; amplifies gold moves 1.5 to 2x, anchoring the gold silver ratio trade.
+- Silver Futures — Dual investment and industrial metal, 50% industrial demand; amplifies gold moves 1.5 to 2x, anchoring the gold silver ratio trade
 - Soybean Futures — Raw oilseed at the front of the crush spread; flat price is a proxy for US China trade and the Brazilian harvest, crushed into meal and oil
 - Soybean Meal Futures — High protein feed residue from crushing beans (ZM); usually the larger crush product by value, so meal strength pulls the whole soybean complex higher
 - Soybean Oil Futures — Vegetable oil crush product (ZL) whose price is set by biofuel mandates and renewable diesel margins more than food; traded against heating oil via BOHO
 - Sugar Futures — ICE No. 11 raw cane sugar; the Brazilian sugar ethanol parity ties it to crude oil, and cane switching is the single most mobile variable in the global supply balance
-- Tin Futures — The smallest and most illiquid LME base metal, half consumed as electronics solder; thin market plus concentrated supply drives sharp 10 to 20% moves.
+- Tin Futures — The smallest and most illiquid LME base metal, half consumed as electronics solder; thin market plus concentrated supply drives sharp 10 to 20% moves
 - TTF Natural Gas — Main European natural gas benchmark, a virtual Dutch hub priced in euros; driven by Norwegian flows, LNG arrivals, and storage, and arbed against Henry Hub and JKM
 - ULSD Heating Oil Futures — NYMEX diesel and heating oil contract (HO), the middle of the barrel; the distillate crack reads industrial and freight momentum, with winter heating and export bans as swing factors
 - Urals Crude — Russia's primary medium sour export grade; the Urals Brent discount is the cleanest gauge of sanction enforcement and the 2 tier global oil market
@@ -345,24 +359,23 @@ Counts by subdomain:
 - USD/ZAR — Rand per dollar, a high beta emerging market carry pair that trades as a gold and platinum export proxy and sells off first in any risk off move
 - Wheat Futures — Chicago soft red winter benchmark (ZW); the most geographically dispersed grain, where Black Sea supply and export politics move price more than US weather
 - WTI Crude Oil — Primary US crude benchmark with physical delivery at landlocked Cushing; storage constraints there drove the negative price of April 2020 and dominate front curve dynamics
-- Zinc Futures — Galvanizing metal (50% of demand) tied to steel and construction cycles; the lead/zinc ratio is a core relative value pair.
+- Zinc Futures — Galvanizing metal (50% of demand) tied to steel and construction cycles; the lead/zinc ratio is a core relative value pair
 
-## Markets (7)
+## Markets (6)
 
-- CLS — FX settlement system that eliminates Herstatt risk by settling both currency legs simultaneously; clears over $6 trillion daily across 18 currencies.
-- COMEX — CME's primary metals futures exchange where US hours price discovery happens; its COT positioning data is the key gold and silver sentiment gauge.
-- EEXI and CII Regulations — IMO carbon rules forcing slow steaming: EEXI caps engine power once, CII grades annual efficiency; both remove effective tonnage and tighten freight supply.
-- LBMA — London OTC market for wholesale physical gold and silver; sets the twice daily benchmark price and the Good Delivery bar standard the world references.
-- LME — Premier base metals exchange with a unique daily prompt date system; its cash to 3 month spread is the key physical tightness indicator.
-- SHFE — China's yuan denominated metals futures exchange; the SHFE to LME price gap, adjusted for VAT and freight, drives physical import flows.
-- Strait of Hormuz — The most important energy chokepoint, carrying roughly 20% of global oil; disruption threats add $5 to $15/barrel of crude risk premium.
+- CLS — FX settlement system that eliminates Herstatt risk by settling both currency legs simultaneously; clears over $6 trillion daily across 18 currencies
+- COMEX — CME's primary metals futures exchange where US hours price discovery happens; its COT positioning data is the key gold and silver sentiment gauge
+- LBMA — London OTC market for wholesale physical gold and silver; sets the twice daily benchmark price and the Good Delivery bar standard the world references
+- LME — Premier base metals exchange with a unique daily prompt date system; its cash to 3 month spread is the key physical tightness indicator
+- SHFE — China's yuan denominated metals futures exchange; the SHFE to LME price gap, adjusted for VAT and freight, drives physical import flows
+- Strait of Hormuz — The most important energy chokepoint, carrying roughly 20% of global oil; disruption threats add $5 to $15/barrel of crude risk premium
 
-## Strategies (25)
+## Strategies (22)
 
-- Arabica-Robusta Spread — Trades the quality gap between Arabica (KC) and Robusta (RC) coffee; roaster substitution anchors mean reversion, but Brazil frost can blow it open.
-- Brent-WTI Spread — Prices the gap between seaborne Brent and landlocked WTI at Cushing; anchored by transportation economics, it mean reverts unless infrastructure regimes shift.
-- Calendar Spread — Buys one delivery month and sells another of the same commodity, isolating forward curve shape while cancelling most directional price risk.
-- Cash and Carry Arbitrage — Buy spot, store it, and sell a future to lock a fixed carry profit; this arb caps contango, with storage the binding constraint.
+- Arabica-Robusta Spread — Trades the quality gap between Arabica (KC) and Robusta (RC) coffee; roaster substitution anchors mean reversion, but Brazil frost can blow it open
+- Brent-WTI Spread — Prices the gap between seaborne Brent and landlocked WTI at Cushing; anchored by transportation economics, it mean reverts unless infrastructure regimes shift
+- Calendar Spread — Buys one delivery month and sells another of the same commodity, isolating forward curve shape while cancelling most directional price risk
+- Cash and Carry Arbitrage — Buy spot, store it, and sell a future to lock a fixed carry profit; this arb caps contango, with storage the binding constraint
 - Cocoa NY-London Spread — Trades ICE US cocoa minus London cocoa converted to dollars, capturing bean quality differentials, GBP/USD moves, and regional grind demand
 - Crack Spread — Refiner's gross margin, refined product value minus crude cost; both a margin hedge and a real time read on crude demand
 - Crush Spread — Soybean processing margin, meal plus oil value minus bean cost; the agricultural twin of the crack spread, quoted in cents per bushel
@@ -374,44 +387,39 @@ Counts by subdomain:
 - KC-Chicago Wheat Spread — Hard red winter minus soft red winter wheat, the market price of milling protein and Southern Plains drought; reverts only at harvest
 - Location Arbitrage — Same commodity priced at different locations; the spread is bounded by transport cost and closes when physical flows respond
 - Platinum-Palladium Spread — Two metals doing the same catalytic converter job; substitution at price extremes gives the spread a structural ceiling and floor
-- Relet — Charter a ship in at fixed hire, employ it out on voyages, and pocket the TCE minus hire margin; structurally long freight
-- Scrubber Spread — VLSFO minus HSFO marine fuel spread (Hi5), the per tonne saving that decides whether a scrubber retrofit pays or strands capex
 - SHFE vs LME Arb — Chinese versus international base metal prices after VAT, freight, and FX; the import parity window driving physical metal flows into China
 - Soybean-Corn Spread — Soybean divided by corn, the acreage battle ratio that mean reverts through spring planting decisions hitting supply 6 months later
 - Spread Trade — Simultaneous long and short in 2 related contracts, profiting from the price difference not direction; lower volatility, margin, and risk
 - Straddle — Long ATM call plus put at one strike, the purest volatility bet; the benchmark FX option quote at each tenor
 - Strangle — Long OTM call plus put at 25 delta strikes, cheaper than a straddle but needs a bigger move; the butterfly building block
-- Strategies — Map of content hub linking every strategy playbook in the vault, grouped by type, separating executable trades from their underlying concepts.
 - Sugar-Ethanol Spread — Brazilian mill mix, sugar parity versus ethanol parity per tonne of cane, carrying a hidden oil beta through the pump
 - Variance Swap — Pure realized variance bet with no direction, delta, or theta; squaring returns means one shock dominates and destroys the short
 
 ## People and firms (4)
 
 - CTA — Systematic managed futures manager, mostly trend following across all liquid futures; largest systematic commodity participant, prized for crisis alpha
-- OPEC — Cartel of 13 producers setting quotas over roughly 30% of global crude, with Saudi Arabia as swing producer; Vienna meetings move Brent $3 to $10 in a session.
-- OPEC+ — Broader oil coalition of the 13 OPEC members plus 10 partners including Russia, controlling roughly 50% of global output; its internal fractures cause the largest supply shocks.
-- Trafigura — One of the largest independent physical trading houses, asset backed and employee owned; its edge is logistics, financing, and arbitrage, hedging every barrel on paper to isolate basis.
+- OPEC — Cartel of 13 producers setting quotas over roughly 30% of global crude, with Saudi Arabia as swing producer; Vienna meetings move Brent $3 to $10 in a session
+- OPEC+ — Broader oil coalition of the 13 OPEC members plus 10 partners including Russia, controlling roughly 50% of global output; its internal fractures cause the largest supply shocks
+- Trafigura — One of the largest independent physical trading houses, asset backed and employee owned; its edge is logistics, financing, and arbitrage, hedging every barrel on paper to isolate basis
 
-## Data and indicators (18)
+## Data and indicators (16)
 
-- API Report — Unofficial Tuesday 4:30 PM ET petroleum inventory print from the industry trade group that previews the EIA by 18 hours and moves overnight WTI.
-- Baltic Exchange and the Dry Indices — London panel assessed dry bulk freight benchmarks whose BDI blends Capesize, Panamax, and Supramax sub indices and sets the settlement reference for Forward Freight Agreements.
-- Baltic Route Codes — Standardised labels like C3 and P2A that fix cargo, vessel size, and port pair for one voyage, defining exactly what an FFA settles against and where basis risk hides.
-- China PMI — Monthly manufacturing survey (NBS and Caixin) of the largest base metals consumer where the surprise versus consensus, not the level, moves copper, AUD, and iron ore.
-- COT Positioning — Percentile analysis of managed money net length from the CFTC report; extremes above the 90th or below the 10th mark crowded trades vulnerable to a catalyst driven unwind.
-- COT Report — Weekly CFTC breakdown of US futures open interest by trader category, released Friday for Tuesday positions; the standard source for spotting crowded speculative extremes.
-- Dollar Index — Weighted geometric mean of USD against 6 currencies, 58% EUR, unchanged since 1973; the daily read on broad dollar strength with inverse correlation to commodities.
-- EIA Report — Official Wednesday 10:30 AM ET US petroleum status report, the highest frequency energy release; the deviation from consensus, with Cushing stocks separate, moves WTI within seconds.
-- ETF Flows — Daily change in physical metal held by precious metal ETFs like GLD; the visible investment demand gauge that separates real money rallies from fragile speculative ones.
-- FX Fix — The WM/Reuters 4PM London benchmark, a 5 minute median that anchors index rebalancing flows; the most important recurring microstructure event in global FX.
-- ICCO — Intergovernmental cocoa body publishing quarterly grindings and annual surplus or deficit forecasts; its deficit revisions steepen the curve into backwardation, cocoa's answer to WASDE.
-- ICE Cocoa Stocks — Certified cocoa in ICE warehouses deliverable against futures, the tightest measure of immediately available supply; falling stocks near expiry drive front month backwardation.
-- IEA — Paris consumer side agency whose monthly Oil Market Report drives medium term positioning; demand and supply revisions move 6 to 24 month calendar spreads, not the front.
-- LME Warehouse Stocks — Daily visible base metals inventory in LME approved warehouses; rate of change and the cancelled warrant ratio flag physical demand and looming squeezes before metal moves.
-- VIX — CBOE index of expected 30 day SPX volatility from a model free option strip; the fear gauge and risk on risk off thermometer that triggers cross asset carry unwinds above 25.
-- VVIX — Implied volatility of VIX options, the vol of vol; a high VVIX with calm VIX signals quiet tail hedging that often precedes a volatility spike and carry unwind.
-- WASDE — USDA monthly global crop balance sheet released near the 10th; the ending stocks and stocks to use figures routinely swing corn, wheat, and soybeans 3 to 5% within minutes.
-- West African Port Arrivals — Weekly cocoa bean arrivals at Ivory Coast and Ghana ports, the highest frequency supply indicator; cumulative shortfalls versus prior seasons front run ICCO production estimates.
+- API Report — Unofficial Tuesday 4:30 PM ET petroleum inventory print from the industry trade group that previews the EIA by 18 hours and moves overnight WTI
+- China PMI — Monthly manufacturing survey (NBS and Caixin) of the largest base metals consumer where the surprise versus consensus, not the level, moves copper, AUD, and iron ore
+- COT Positioning — Percentile analysis of managed money net length from the CFTC report; extremes above the 90th or below the 10th mark crowded trades vulnerable to a catalyst driven unwind
+- COT Report — Weekly CFTC breakdown of US futures open interest by trader category, released Friday for Tuesday positions; the standard source for spotting crowded speculative extremes
+- Dollar Index — Weighted geometric mean of USD against 6 currencies, 58% EUR, unchanged since 1973; the daily read on broad dollar strength with inverse correlation to commodities
+- EIA Report — Official Wednesday 10:30 AM ET US petroleum status report, the highest frequency energy release; the deviation from consensus, with Cushing stocks separate, moves WTI within seconds
+- ETF Flows — Daily change in physical metal held by precious metal ETFs like GLD; the visible investment demand gauge that separates real money rallies from fragile speculative ones
+- FX Fix — The WM/Reuters 4PM London benchmark, a 5 minute median that anchors index rebalancing flows; the most important recurring microstructure event in global FX
+- ICCO — Intergovernmental cocoa body publishing quarterly grindings and annual surplus or deficit forecasts; its deficit revisions steepen the curve into backwardation, cocoa's answer to WASDE
+- ICE Cocoa Stocks — Certified cocoa in ICE warehouses deliverable against futures, the tightest measure of immediately available supply; falling stocks near expiry drive front month backwardation
+- IEA — Paris consumer side agency whose monthly Oil Market Report drives medium term positioning; demand and supply revisions move 6 to 24 month calendar spreads, not the front
+- LME Warehouse Stocks — Daily visible base metals inventory in LME approved warehouses; rate of change and the cancelled warrant ratio flag physical demand and looming squeezes before metal moves
+- VIX — CBOE index of expected 30 day SPX volatility from a model free option strip; the fear gauge and risk on risk off thermometer that triggers cross asset carry unwinds above 25
+- VVIX — Implied volatility of VIX options, the vol of vol; a high VVIX with calm VIX signals quiet tail hedging that often precedes a volatility spike and carry unwind
+- WASDE — USDA monthly global crop balance sheet released near the 10th; the ending stocks and stocks to use figures routinely swing corn, wheat, and soybeans 3 to 5% within minutes
+- West African Port Arrivals — Weekly cocoa bean arrivals at Ivory Coast and Ghana ports, the highest frequency supply indicator; cumulative shortfalls versus prior seasons front run ICCO production estimates
 
 ## Infrastructure (24)
 
@@ -440,56 +448,61 @@ Counts by subdomain:
 - TWAP — Execution algorithm that slices an order into equal pieces at fixed time intervals ignoring volume; preferred for lumpy commodity liquidity and 24 hour FX where it resists gaming
 - VWAP — Volume weighted average price serving as both the standard institutional execution benchmark and an algorithm that paces child orders proportional to expected volume per bucket
 
-## Cases (1)
+## Cases (3)
 
-- Cases — Map of content for every case card in the vault.
+- 2022 European Gas Crisis and US LNG — Russian pipeline cuts left LNG as the only fast supply, so flexible US offtake holders captured the TTF to Henry Hub gap while plants earned only fees
+- Hunt Brothers Silver Corner 1980 — The Hunts took delivery until shorts could not find silver, until rule changes, scrap supply and margin calls broke the corner on Silver Thursday
+- Probo Koala 2006 — Trafigura's gasoline blending margin on cheap coker naphtha rested on unpriced waste disposal, ending in the Abidjan dumping and settlements
 
-## Physical commodities (10)
+## Index pages (13)
 
-- Agricultural — Index and starter concept checklist for Agricultural.
-- Base metals — Index and starter concept checklist for Base metals.
-- Crude oil — Index and starter concept checklist for Crude oil.
-- Freight and shipping — Index and starter concept checklist for Freight and shipping.
-- Natural gas and LNG — Index and starter concept checklist for Natural gas and LNG.
-- Physical commodities — Learning area structured by commodity, complementing the concept based notes in the rest of the vault.
-- Power and renewables — Index and starter concept checklist for Power and renewables.
-- Precious metals — Index and starter concept checklist for Precious metals.
-- Reading log — Books, papers, reports, articles I read in the physical commodities learning path.
-- Refined products — Index and starter concept checklist for Refined products.
+- Agricultural — Index and starter concept checklist for Agricultural
+- Base metals — Index and starter concept checklist for Base metals
+- Cases — Map of content for every case card in the vault
+- Crude oil — Index and starter concept checklist for Crude oil
+- Freight and shipping — Index and starter concept checklist for Freight and shipping
+- Market and Desk Map — The whole complex in 1 page: the market tree by hub, every desk's book including cross hub trades, and the chains that link hubs
+- Natural gas and LNG — Index and starter concept checklist for Natural gas and LNG
+- Physical commodities — Learning area structured by commodity, complementing the concept based notes in the rest of the vault
+- Power and renewables — Index and starter concept checklist for Power and renewables
+- Precious metals — Index and starter concept checklist for Precious metals
+- Reading log — Books, papers, reports, articles I read in the physical commodities learning path
+- Refined products — Index and starter concept checklist for Refined products
+- Strategies — Map of content hub linking every strategy playbook in the vault, grouped by type, separating executable trades from their underlying concepts
 
 ---
 
 # Deepest notes
 
-Top 30 notes by length (load these in full when needed):
+The 30 longest notes by word count, with their path. Load these in full when a question needs depth.
 
-1. Sugar-Ethanol Spread (2020 words)
-2. Crack Spread (1836 words)
-3. Trading Taxonomy (1786 words)
-4. Charter Party (1761 words)
-5. Bunkers, IFO versus MGO, and the Bunker Hedge (1713 words)
-6. Time Charter (1663 words)
-7. Harvest Pressure (1650 words)
-8. EEXI and CII Regulations (1505 words)
-9. Time Charter Equivalent (1504 words)
-10. Physical vs Paper Freight (1500 words)
-11. Freight Options (1492 words)
-12. Voyage Charter (1492 words)
-13. Wet Tanker Classes (1492 words)
-14. KC-Chicago Wheat Spread (1480 words)
-15. Laytime, Demurrage and Despatch (1478 words)
-16. Dry Bulk versus Wet Bulk (1461 words)
-17. Baltic Exchange and the Dry Indices (1459 words)
-18. Voyage Charter vs Time Charter (1442 words)
-19. Full Carry (1439 words)
-20. Scrubber Spread (1436 words)
-21. Forward Freight Agreement (1435 words)
-22. Port Congestion and Waiting Time (1433 words)
-23. Relet (1433 words)
-24. Vessel Classes and Deadweight Tonnage (1431 words)
-25. Baltic Route Codes (1403 words)
-26. War Risk Premium (1385 words)
-27. Ballast Leg Economics (1367 words)
-28. Market Hire (1360 words)
-29. Bunker Risk (1344 words)
-30. Zomma (1343 words)
+1. Market and Desk Map (2073 words) `Physical commodities/00 Market and Desk Map.md`
+2. Sugar-Ethanol Spread (1993 words) `04-Strategies/relative-value/Sugar-Ethanol Spread.md`
+3. Crack Spread (1816 words) `04-Strategies/relative-value/Crack Spread.md`
+4. Trading Taxonomy (1758 words) `01-Concepts/market-structure/Trading Taxonomy.md`
+5. Charter Party (1746 words) `01-Concepts/market-structure/Charter Party.md`
+6. Bunkers, IFO versus MGO, and the Bunker Hedge (1687 words) `01-Concepts/pricing-and-valuation/Bunkers, IFO versus MGO, and the Bunker Hedge.md`
+7. Time Charter (1647 words) `01-Concepts/market-structure/Time Charter.md`
+8. Harvest Pressure (1631 words) `01-Concepts/pricing-and-valuation/Harvest Pressure.md`
+9. Time Charter Equivalent (1487 words) `01-Concepts/pricing-and-valuation/Time Charter Equivalent.md`
+10. EEXI and CII Regulations (1480 words) `03-Markets/EEXI and CII Regulations.md`
+11. Voyage Charter (1476 words) `01-Concepts/market-structure/Voyage Charter.md`
+12. Physical vs Paper Freight (1475 words) `01-Concepts/market-structure/Physical vs Paper Freight.md`
+13. Freight Options (1473 words) `01-Concepts/market-structure/Freight Options.md`
+14. Wet Tanker Classes (1469 words) `01-Concepts/market-structure/Wet Tanker Classes.md`
+15. Laytime, Demurrage and Despatch (1461 words) `01-Concepts/market-structure/Laytime, Demurrage and Despatch.md`
+16. KC-Chicago Wheat Spread (1458 words) `04-Strategies/relative-value/KC-Chicago Wheat Spread.md`
+17. Baltic Exchange and the Dry Indices (1439 words) `06-Data-and-Indicators/Baltic Exchange and the Dry Indices.md`
+18. Dry Bulk versus Wet Bulk (1437 words) `01-Concepts/market-structure/Dry Bulk versus Wet Bulk.md`
+19. Full Carry (1420 words) `01-Concepts/pricing-and-valuation/Full Carry.md`
+20. Forward Freight Agreement (1419 words) `01-Concepts/market-structure/Forward Freight Agreement.md`
+21. Voyage Charter vs Time Charter (1419 words) `01-Concepts/market-structure/Voyage Charter vs Time Charter.md`
+22. Relet (1415 words) `04-Strategies/relative-value/Relet.md`
+23. Port Congestion and Waiting Time (1413 words) `01-Concepts/market-structure/Port Congestion and Waiting Time.md`
+24. Scrubber Spread (1412 words) `04-Strategies/relative-value/Scrubber Spread.md`
+25. Vessel Classes and Deadweight Tonnage (1406 words) `01-Concepts/market-structure/Vessel Classes and Deadweight Tonnage.md`
+26. Baltic Route Codes (1383 words) `06-Data-and-Indicators/Baltic Route Codes.md`
+27. War Risk Premium (1361 words) `01-Concepts/pricing-and-valuation/War Risk Premium.md`
+28. Ballast Leg Economics (1349 words) `01-Concepts/pricing-and-valuation/Ballast Leg Economics.md`
+29. Market Hire (1341 words) `01-Concepts/pricing-and-valuation/Market Hire.md`
+30. Zomma (1326 words) `01-Concepts/quantitative/Zomma.md`
