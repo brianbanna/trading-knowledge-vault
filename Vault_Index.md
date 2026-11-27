@@ -36,7 +36,7 @@ Added since the 2026-11-27 index (9): 2020 Floating Storage; Average Price Settl
 - Basis Point — 0.01%, the standard unit for quoting rate moves, swap spreads, and yield differentials; misreading it as a full percent is a 100x error
 - Bid — The lower side of a two way quote, the price you receive when selling immediately; bids vanish fast on bad news, worsening fills for sellers who wait
 - Big Figure — The round number handle of an FX rate that dealers omit when quoting, and a psychological level where option barriers and stop clusters concentrate
-- Bill of Lading — The bill of lading (B/L) is the document the ship issues when cargo is loaded
+- Bill of Lading — Receipt, contract of carriage and document of title for a cargo; when the original lags the ship, release against an LOI swaps certain demurrage for credit risk on the signer
 - Cable — Desk slang for GBP/USD, named after the 1866 transatlantic telegraph cable, driven by Bank of England policy and UK political risk
 - Cancel — Withdrawing a resting order before it fills, where the round trip latency window leaves it exposed to being picked off on a stale quote
 - Cancelled Warrants — LME warrants flagged for withdrawal, a leading indicator of physical metal demand; a high cancellation ratio signals shrinking deliverable supply and squeeze risk
@@ -66,7 +66,7 @@ Added since the 2026-11-27 index (9): 2020 Floating Storage; Average Price Settl
 - G10 Currencies — The 10 most liquid developed market currencies forming 45 pairs and 80% of FX turnover; the default universe for systematic carry, momentum, and value strategies
 - Grains — CBOT agricultural futures in corn, wheat, soybeans, and rice; seasonal and WASDE driven, where weather shocks in key regions can trigger 30 to 50% rallies
 - Hard Commodities — Mined or extracted resources like energy and metals with long supply lead times and indefinite storage; delayed supply response drives multi year boom and bust cycles
-- Incoterms — Incoterms are the standard delivery terms of a sale contract, published by the International Chamber of Commerce
+- Incoterms — Delivery terms that set who charters, where risk passes and who insures; buy FOB and sell delivered means short freight until the ship is fixed
 - Internalization — Dealers crossing opposing client orders on their own book instead of hedging externally, capturing the full spread risk free; top FX banks internalize 60 to 80% of spot, shrinking public price discovery
 - IOC — Immediate or Cancel order that fills whatever liquidity is available now and discards the rest, never resting on the book; the default aggressor type for taking depth without revealing total size
 - Last Look — The dealer's right to reject a client trade within a 50 to 200 ms window after submission; a free option on client flow and one of the largest hidden costs in FX execution
@@ -96,7 +96,7 @@ Added since the 2026-11-27 index (9): 2020 Floating Storage; Average Price Settl
 - Sources of Trading House Edge — Competition squeezes each physical spread to the marginal house's cost; a house keeps its own cost advantage, which comes from assets, contracts, information and balance sheet, not from a better model
 - Speculator — Non commercial trader taking price risk for profit with no physical exposure; supplies the liquidity that lets hedgers offload risk
 - Spot Rate — Current price for immediate (T+2) currency exchange; the anchor from which forwards, swaps, and options are priced
-- Squeeze and Corner — A squeeze happens when shorts must deliver or buy back and the deliverable supply is too small, so the prompt price jumps above later months
+- Squeeze and Corner — Shorts who cannot find deliverable supply pay up in the front spread; a corner engineers this and usually fails on rule changes, new supply or collateral calls
 - Stop Loss — Order that converts to a market order at a set level to cap trade losses; gaps can breach the intended limit
 - Swap — OTC fixed for floating cash exchange over a commodity index; a strip of forwards and the primary custom hedging tool for producers
 - Tank Tops — Crude storage near full capacity forcing shut ins and deep discounts; the condition behind April 2020's negative WTI print
@@ -112,7 +112,7 @@ Added since the 2026-11-27 index (9): 2020 Floating Storage; Average Price Settl
 
 - API Gravity — Inverted density scale for crude where higher means lighter oil; drives refined product yield, refinery fit, and grade price differentials
 - ATM — Option strike set at the forward rate, carrying maximum time value and zero intrinsic; the headline vol that anchors the entire FX surface
-- Average Price Settlement — Physical cargoes are rarely priced at 1 fixed number
+- Average Price Settlement — Cargoes price on benchmark averages over pricing windows; hedging each pricing day as it fixes keeps the differential and leaves basis, timing and margin calls
 - Backwardation — Downward sloping curve where deferred delivery trades below nearby, signaling tight near term supply and paying long positions positive roll yield
 - Backwardation Roll Gain — Profit from rolling a long future when the front sits above the deferred; a persistent commodity carry return that mirrors FX carry
 - Barrier Option — Exotic whose payoff switches on or off when spot touches a level (knock in or knock out); cheaper than a vanilla and the dominant FX exotic flow
@@ -300,16 +300,16 @@ Added since the 2026-11-27 index (9): 2020 Floating Storage; Average Price Settl
 - Charter Party — The written contract that hires a ship, where clause wording on laytime, demurrage, and off hire can move more money than the headline freight rate
 - Dry Bulk versus Wet Bulk — Splits freight into solid cargo on bulk carriers versus liquid cargo on tankers; mechanically separate fleets with their own indices, demand drivers, and no cross hedging
 - EEXI and CII Regulations — IMO carbon rules forcing slow steaming: EEXI caps engine power once, CII grades annual efficiency; both remove effective tonnage and tighten freight supply
-- FFA Settlement and Rolls — A standard dry bulk FFA month settles against the average of every published Baltic index day in that month; a quarter averages its 3 months and a calendar year its 12
+- FFA Settlement and Rolls — Dry bulk FFA months settle on the average of every index day, so the front month loses sensitivity to spot as days lock in, and rolls carry no storage arbitrage
 - Forward Freight Agreement — Cash settled swap on a Baltic freight route, letting a trader fix a shipping rate on paper months ahead with no vessel involved
 - Freight — Seaborne shipping cost quoted in Worldscale; the gating variable deciding whether cross basin crude arbitrage is economic, and one of the most volatile inputs in commodities
 - Freight Basis Risk — Residual gap left after hedging a physical lane with an index FFA; the wedge between your route and the Baltic basket where hedged freight PnL lands
 - Freight Options — Asian style options on FFA routes settling against the average Baltic assessment; pay a premium to cap or floor freight cost while keeping favourable moves
 - Freight Rate Risk — Exposure of PnL to changes in the cost of moving cargo by sea; the gating variable that decides whether a location arbitrage clears
-- Hedge Ratio — The hedge ratio is the quantity of hedge instrument held per unit of physical exposure
+- Hedge Ratio — Hedge units per unit of physical exposure; a proxy hedge sizes the closest liquid contract by relative moves and keeps the basis risk
 - Laytime, Demurrage and Despatch — The voyage charter time framework where exceeding the loading and discharge allowance triggers daily demurrage penalties while beating it earns half rate despatch; the largest source of cash leakage on a fixture
 - Market Hire — Prevailing daily time charter rate you mark open period freight positions against; the freight forward curve compressed into one number
-- Notice of Readiness — The notice of readiness (NOR) is the master's formal message that the ship has arrived and is ready to load or discharge
+- Notice of Readiness — The master's notice that starts laytime only if valid on where, ready and when; berth, port and WIBON terms decide who pays for waiting
 - Physical vs Paper Freight — The two ways to take a freight view: chartering real steel with operational alpha and capital tied up, versus cash settled FFAs on a Baltic index; the core desk capital allocation question, with basis as residual
 - Port Congestion and Waiting Time — Vessels queuing at anchor shrink effective fleet supply without changing fleet size; anchorage counts lead the Baltic dry indices
 - Relet — Charter a ship in at fixed hire, employ it out on voyages, and pocket the TCE minus hire margin; structurally long freight
@@ -323,7 +323,7 @@ Added since the 2026-11-27 index (9): 2020 Floating Storage; Average Price Settl
 - Voyage Charter vs Time Charter — The 2 ways to hire a ship, splitting who pays bunkers and bears freight risk; the first risk decision that tells a freight trader what to hedge
 - War Risk Premium — The per voyage marine insurance charge for transiting a contested chokepoint that becomes a hard per barrel toll, keeping the Brent curve bid even as flat price fades
 - Wet Tanker Classes — The tanker size ladder from MR to VLCC crossed with the dirty versus clean split, fixing which cargoes a ship lifts and which freight market prices it
-- Worldscale — Worldscale is the unit tanker freight is quoted in
+- Worldscale — Tanker freight quoted as a percentage of a yearly flat rate per route; WS140 on a 15 $/t flat rate is 21 $/t, a ruler rather than a price
 
 ## Instruments (41)
 
@@ -458,7 +458,7 @@ Added since the 2026-11-27 index (9): 2020 Floating Storage; Average Price Settl
 
 ## Cases (4)
 
-- 2020 Floating Storage — In March and April 2020 demand collapsed and supply jumped, the oil curve went into steep contango, and houses bought cheap prompt crude, stored it on tankers and sold it forward
+- 2020 Floating Storage — Steep 2020 contango paid houses to store crude on tankers and sell forward, until the rush pushed VLCC storage hire to about 86,000 $/day
 - 2022 European Gas Crisis and US LNG — Russian pipeline cuts left LNG as the only fast supply, so flexible US offtake holders captured the TTF to Henry Hub gap while plants earned only fees
 - Hunt Brothers Silver Corner 1980 — The Hunts took delivery until shorts could not find silver, until rule changes, scrap supply and margin calls broke the corner on Silver Thursday
 - Probo Koala 2006 — Trafigura's gasoline blending margin on cheap coker naphtha rested on unpriced waste disposal, ending in the Abidjan dumping and settlements
