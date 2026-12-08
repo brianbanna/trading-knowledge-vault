@@ -40,6 +40,7 @@ A card carries the domain tag of its market, so it takes the colour of that doma
 - [[2022 European Gas Crisis and US LNG]]: flexible US offtake captured the TTF to Henry Hub gap while new supply could not enter
 - [[Probo Koala 2006]]: a blending margin that rested on unpriced waste disposal
 - [[2020 Floating Storage]]: contango above the cost of a tanker paid until the rush priced the ships
+- [[Weisser and Soviet Oil 1954]]: barrels outside the majors' chain traded at a real price and undercut the posted price
 
 ## Metals
 
